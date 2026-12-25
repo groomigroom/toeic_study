@@ -28,6 +28,10 @@ knowledgeable
 지식이 있는, 아는 것이 많은
 organize
 준비하다, 정리하다
+organizer
+주최자, 조직자
+research and development
+연구 개발
 
 {'question': 'addition', 'answer': '추가된 것, 추가'},
 {'question': 'adopt', 'answer': '채택하다, 입양하다'},
@@ -44,11 +48,9 @@ organize
 {'question': 'keynote speaker', 'answer': '기조 연설자'},
 {'question': 'knowledgeable', 'answer': '지식이 있는, 아는 것이 많은'},
 {'question': 'organize', 'answer': '준비하다, 정리하다'},
+{'question': 'organizer', 'answer': '주최자, 조직자'},
+{'question': 'research and development', 'answer': '연구 개발'},
 
-organizer
-주최자, 조직자
-research and development
-연구 개발
 serve
 ~로 근무하다, 역할을 하다
 staff
