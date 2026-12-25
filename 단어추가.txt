@@ -57,6 +57,9 @@ throughout
 <p>among</p>
 <p>~에 둘러쌓인, 중에</p>
 
+<p>announce</p>
+<p>발표하다</p>
+
 <p>application</p>
 <p>지원서, 신청서</p>
 
@@ -96,6 +99,9 @@ throughout
 <p>keynote speaker</p>
 <p>기조 연설자</p>
 
+<p>kindly</p>
+<p>친절하게, 친절한</p>
+
 <p>knowledgeable</p>
 <p>지식이 있는, 아는 것이 많은</p>
 
@@ -129,7 +135,3 @@ throughout
 <p>throughout</p>
 <p>~전반에, 내내</p>
 
-announce
-발표하다
-kindly
-친절하게, 친절한
