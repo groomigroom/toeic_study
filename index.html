@@ -6,27 +6,127 @@
     <title>toeic</title>
 </head>
 <body>
-    <div id="one">
-        <p>1번</p>
-        <p style="display: none;">답</p>
+    <div class="box">
+        <p>addition</p>
+        <p style="display: none;">추가된 것, 추가</p>
     </div>
-    <div id="two">
-        <p>2번</p>
-        <p style="display: none;">답</p>
+    <div class="box">
+        <p>adopt</p>
+        <p style="display: none;">채택하다, 입양하다</p>
     </div>
-    <div id="three">
-        <p>3번</p>
-        <p style="display: none;">답</p>
+    <div class="box">
+        <p>address</p>
+        <p style="display: none;">연설하다, ~라고 부르다</p>
     </div>
+    <div class="box">
+        <p>among</p>
+        <p style="display: none;">~에 둘러쌓인, 중에</p>
+    </div>
+    <div class="box">
+        <p>announce</p>
+        <p style="display: none;">발표하다</p>
+    </div>
+    <div class="box">
+        <p>application</p>
+        <p style="display: none;">지원서, 신청서</p>
+    </div>
+    <div class="box">
+        <p>apply for</p>
+        <p style="display: none;">~에 지원하다</p>
+    </div>
+    <div class="box">
+        <p>assign</p>
+        <p style="display: none;">선임하다, 배치하다</p>
+    </div>
+    <div class="box">
+        <p>assistant</p>
+        <p style="display: none;">보조원, 조수</p>
+    </div>
+    <div class="box">
+        <p>concern</p>
+        <p style="display: none;">관계가 있다, 걱정하다</p>
+    </div>
+    <div class="box">
+        <p>convention</p>
+        <p style="display: none;">협의회, 대회</p>
+    </div>
+    <div class="box">
+        <p>decide</p>
+        <p style="display: none;">결정하다, 결정을 내리다</p>
+    </div>
+    <div class="box">
+        <p>department</p>
+        <p style="display: none;">부서</p>
+    </div>
+    <div class="box">
+        <p>experienced</p>
+        <p style="display: none;">경험이 풍부한</p>
+    </div>
+    <div class="box">
+        <p>general</p>
+        <p style="display: none;">일반적인, 보통의</p>
+    </div>
+    <div class="box">
+        <p>inaugural</p>
+        <p style="display: none;">취임의, 개회의</p>
+    </div>
+    <div class="box">
+        <p>initial</p>
+        <p style="display: none;">처음의, 이름의 첫 글자</p>
+    </div>
+
+
+
+
+<p>keynote speaker</p>
+<p>기조 연설자</p>
+
+<p>kindly</p>
+<p>친절하게, 친절한</p>
+
+<p>knowledgeable</p>
+<p>지식이 있는, 아는 것이 많은</p>
+
+<p>muralist</p>
+<p>벽화가</p>
+
+<p>organize</p>
+<p>준비하다, 정리하다</p>
+
+<p>organizer</p>
+<p>주최자, 조직자</p>
+
+<p>pleasure</p>
+<p>기쁨</p>
+
+<p>refreshment</p>
+<p>가벼운 식사, 원기 회복</p>
+
+<p>research and development</p>
+<p>연구 개발</p>
+
+<p>serve</p>
+<p>~로 근무하다, 역할을 하다</p>
+
+<p>staff</p>
+<p>직원, 직원으로 일하다</p>
+
+<p>supervisor</p>
+<p>관리자</p>
+
+<p>throughout</p>
+<p>~전반에, 내내</p>
     <script>
-        const divs = [document.querySelector("#one"),
-            document.querySelector("#two"),
-            document.querySelector("#three")
-        ]
-        const questionAndAnswers = [{'question': 'groomi', 'answer': '답'},
-            {'question': 'groomgroom', 'answer': '답2'},
-            {'question': 'groomgroom22', 'answer': '답3'},
-        ]
+        const boxs = document.querySelectorAll(".box");
+        
+        boxs.forEach((boxx, index) => {
+            const pTags = boxx.querySelectorAll("p")
+
+            boxx.addEventListener("click", () => {
+                pTags[1].style.display = "block"
+            })
+        })
+
 
         divs.forEach((div, index) => {
             // 현재 순회 중인 div 안의 p 태그들 선택
