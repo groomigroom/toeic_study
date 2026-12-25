@@ -65,7 +65,12 @@ throughout
 {'question': 'pleasure', 'answer': '기쁨'},
 {'question': 'research and development', 'answer': '연구 개발'},
 {'question': 'serve', 'answer': '~로 근무하다, 역할을 하다'},
-{'question': 'serve', 'answer': '~로 근무하다, 역할을 하다'},
 {'question': 'staff', 'answer': '직원, 직원으로 일하다'},
 {'question': 'supervisor', 'answer': '관리자'},
 {'question': 'throughout', 'answer': '~전반에, 내내'},
+
+among
+general
+initial
+muralist
+refreshment
