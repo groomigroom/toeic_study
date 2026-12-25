@@ -122,5 +122,6 @@ throughout
 
 
 initial
+처음의, 이름의 첫 글자
 muralist
 refreshment
