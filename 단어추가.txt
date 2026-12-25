@@ -1,5 +1,6 @@
-{'question': 'addition', 'answer': '답'}
+{'question': 'addition', 'answer': '추가된 것, 추가'}
 addition
+추가된 것, 추가
 adopt
 채택하다, 입양하다
 address
