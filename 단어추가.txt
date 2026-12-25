@@ -34,6 +34,8 @@ research and development
 연구 개발
 serve
 ~로 근무하다, 역할을 하다
+staff
+직원, 직원으로 일하다
 
 {'question': 'addition', 'answer': '추가된 것, 추가'},
 {'question': 'adopt', 'answer': '채택하다, 입양하다'},
@@ -54,9 +56,8 @@ serve
 {'question': 'research and development', 'answer': '연구 개발'},
 {'question': 'serve', 'answer': '~로 근무하다, 역할을 하다'},
 {'question': 'serve', 'answer': '~로 근무하다, 역할을 하다'},
-{'question': 'staff', 'answer': ''},
+{'question': 'staff', 'answer': '직원, 직원으로 일하다'},
 
-staff
 supervisor
 관리자
 throughout
