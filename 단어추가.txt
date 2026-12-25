@@ -48,12 +48,13 @@ throughout
 <p>addition</p>
 <p>추가된 것, 추가</p>
 
-<p>addition</p>
-<p>추가된 것, 추가</p>
+<p>adopt</p>
+<p>채택하다, 입양하다</p>
+
+<p>address</p>
+<p>연설하다, ~라고 부르다</p>
 
 
-{'question': 'adopt', 'answer': '채택하다, 입양하다'},
-{'question': 'address', 'answer': '연설하다, ~라고 부르다'},
 {'question': 'application', 'answer': '지원서, 신청서'},
 {'question': 'apply for', 'answer': '~에 지원하다'},
 {'question': 'assign', 'answer': '선임하다, 배치하다'},
