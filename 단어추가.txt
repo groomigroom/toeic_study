@@ -14,6 +14,10 @@ assistant
 보조원, 조수
 concern
 관계가 있다, 걱정하다
+convention
+협의회, 대회
+decide
+결정하다, 결정을 내리다
 
 {'question': 'addition', 'answer': '추가된 것, 추가'},
 {'question': 'adopt', 'answer': '채택하다, 입양하다'},
@@ -23,10 +27,9 @@ concern
 {'question': 'assign', 'answer': '선임하다, 배치하다'},
 {'question': 'assistant', 'answer': '보조원, 조수'},
 {'question': 'concern', 'answer': '관계가 있다, 걱정하다'},
+{'question': 'convention', 'answer': '협의회, 대회'},
+{'question': 'decide', 'answer': '결정하다, 결정을 내리다'},
 
-convention
-협의회, 대회
-decide
 department
 experienced
 경험이 풍부한
