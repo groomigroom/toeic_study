@@ -84,6 +84,9 @@ throughout
 <p>experienced</p>
 <p>경험이 풍부한</p>
 
+<p>general</p>
+<p>일반적인, 보통의</p>
+
 <p>inaugural</p>
 <p>취임의, 개회의</p>
 
@@ -118,7 +121,6 @@ throughout
 <p>~전반에, 내내</p>
 
 
-general
 initial
 muralist
 refreshment
