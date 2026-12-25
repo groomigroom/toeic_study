@@ -90,6 +90,9 @@ throughout
 <p>inaugural</p>
 <p>취임의, 개회의</p>
 
+<p>initial</p>
+<p>처음의, 이름의 첫 글자</p>
+
 <p>keynote speaker</p>
 <p>기조 연설자</p>
 
@@ -121,7 +124,6 @@ throughout
 <p>~전반에, 내내</p>
 
 
-initial
-처음의, 이름의 첫 글자
+
 muralist
 refreshment
