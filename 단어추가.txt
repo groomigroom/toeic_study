@@ -22,6 +22,8 @@ department
 부서
 experienced
 경험이 풍부한
+inaugural
+취임의, 개회의
 keynote speaker
 기조 연설자
 knowledgeable
@@ -55,6 +57,7 @@ throughout
 {'question': 'decide', 'answer': '결정하다, 결정을 내리다'},
 {'question': 'department', 'answer': '부서'},
 {'question': 'experienced', 'answer': '경험이 풍부한'},
+{'question': 'inaugural', 'answer': '취임의, 개회의'},
 {'question': 'keynote speaker', 'answer': '기조 연설자'},
 {'question': 'knowledgeable', 'answer': '지식이 있는, 아는 것이 많은'},
 {'question': 'organize', 'answer': '준비하다, 정리하다'},
