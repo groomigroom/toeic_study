@@ -96,10 +96,18 @@ throughout
 <p>organizer</p>
 <p>주최자, 조직자</p>
 
-{'question': 'pleasure', 'answer': '기쁨'},
-{'question': 'research and development', 'answer': '연구 개발'},
-{'question': 'serve', 'answer': '~로 근무하다, 역할을 하다'},
-{'question': 'staff', 'answer': '직원, 직원으로 일하다'},
+<p>pleasure</p>
+<p>기쁨</p>
+
+<p>research and development</p>
+<p>연구 개발</p>
+
+<p>serve</p>
+<p>~로 근무하다, 역할을 하다</p>
+
+<p>staff</p>
+<p>직원, 직원으로 일하다</p>
+
 {'question': 'supervisor', 'answer': '관리자'},
 {'question': 'throughout', 'answer': '~전반에, 내내'},
 
