@@ -1,8 +1,11 @@
-{'question': 'addition', 'answer': '추가된 것, 추가'}
 addition
 추가된 것, 추가
 adopt
 채택하다, 입양하다
+
+{'question': 'addition', 'answer': '추가된 것, 추가'},
+{'question': 'adopt', 'answer': '채택하다, 입양하다'}
+
 address
 연설하다, ~라고 부르다
 application
