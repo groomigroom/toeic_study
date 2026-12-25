@@ -24,6 +24,10 @@ experienced
 경험이 풍부한
 keynote speaker
 기조 연설자
+knowledgeable
+지식이 있는, 아는 것이 많은
+organize
+준비하다, 정리하다
 
 {'question': 'addition', 'answer': '추가된 것, 추가'},
 {'question': 'adopt', 'answer': '채택하다, 입양하다'},
@@ -38,10 +42,9 @@ keynote speaker
 {'question': 'department', 'answer': '부서'},
 {'question': 'experienced', 'answer': '경험이 풍부한'},
 {'question': 'keynote speaker', 'answer': '기조 연설자'},
+{'question': 'knowledgeable', 'answer': '지식이 있는, 아는 것이 많은'},
+{'question': 'organize', 'answer': '준비하다, 정리하다'},
 
-knowledgeable
-지식이 있는, 아는 것이 많은
-organize
 organizer
 주최자, 조직자
 research and development
