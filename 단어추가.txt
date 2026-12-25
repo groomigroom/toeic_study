@@ -108,8 +108,12 @@ throughout
 <p>staff</p>
 <p>직원, 직원으로 일하다</p>
 
-{'question': 'supervisor', 'answer': '관리자'},
-{'question': 'throughout', 'answer': '~전반에, 내내'},
+<p>supervisor</p>
+<p>관리자</p>
+
+<p>throughout</p>
+<p>~전반에, 내내</p>
+
 
 among
 general
