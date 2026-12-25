@@ -87,10 +87,15 @@ throughout
 <p>keynote speaker</p>
 <p>기조 연설자</p>
 
+<p>knowledgeable</p>
+<p>지식이 있는, 아는 것이 많은</p>
 
-{'question': 'knowledgeable', 'answer': '지식이 있는, 아는 것이 많은'},
-{'question': 'organize', 'answer': '준비하다, 정리하다'},
-{'question': 'organizer', 'answer': '주최자, 조직자'},
+<p>organize</p>
+<p>준비하다, 정리하다</p>
+
+<p>organizer</p>
+<p>주최자, 조직자</p>
+
 {'question': 'pleasure', 'answer': '기쁨'},
 {'question': 'research and development', 'answer': '연구 개발'},
 {'question': 'serve', 'answer': '~로 근무하다, 역할을 하다'},
