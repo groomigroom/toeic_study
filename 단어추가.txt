@@ -29,8 +29,12 @@ decide
 {'question': 'concern', 'answer': '관계가 있다, 걱정하다'},
 {'question': 'convention', 'answer': '협의회, 대회'},
 {'question': 'decide', 'answer': '결정하다, 결정을 내리다'},
+{'question': 'department', 'answer': '부서'},
+{'question': 'experienced', 'answer': '경험이 풍부한'},
+{'question': 'keynote speaker', 'answer': '기조 연설자'},
 
 department
+부서
 experienced
 경험이 풍부한
 keynote speaker
