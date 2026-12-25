@@ -45,7 +45,13 @@ supervisor
 throughout
 ~전반에, 내내
 
-{'question': 'addition', 'answer': '추가된 것, 추가'},
+<p>addition</p>
+<p>추가된 것, 추가</p>
+
+<p>addition</p>
+<p>추가된 것, 추가</p>
+
+
 {'question': 'adopt', 'answer': '채택하다, 입양하다'},
 {'question': 'address', 'answer': '연설하다, ~라고 부르다'},
 {'question': 'application', 'answer': '지원서, 신청서'},
