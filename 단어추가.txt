@@ -54,9 +54,13 @@ throughout
 <p>address</p>
 <p>연설하다, ~라고 부르다</p>
 
+<p>application</p>
+<p>지원서, 신청서</p>
 
-{'question': 'application', 'answer': '지원서, 신청서'},
-{'question': 'apply for', 'answer': '~에 지원하다'},
+<p>apply for</p>
+<p>~에 지원하다</p>
+
+
 {'question': 'assign', 'answer': '선임하다, 배치하다'},
 {'question': 'assistant', 'answer': '보조원, 조수'},
 {'question': 'concern', 'answer': '관계가 있다, 걱정하다'},
