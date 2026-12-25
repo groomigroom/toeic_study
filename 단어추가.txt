@@ -54,6 +54,9 @@ throughout
 <p>address</p>
 <p>연설하다, ~라고 부르다</p>
 
+<p>among</p>
+<p>~에 둘러쌓인, 중에</p>
+
 <p>application</p>
 <p>지원서, 신청서</p>
 
@@ -115,7 +118,6 @@ throughout
 <p>~전반에, 내내</p>
 
 
-among
 general
 initial
 muralist
