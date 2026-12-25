@@ -69,10 +69,16 @@ throughout
 <p>concern</p>
 <p>관계가 있다, 걱정하다</p>
 
+<p>convention</p>
+<p>협의회, 대회</p>
 
-{'question': 'convention', 'answer': '협의회, 대회'},
-{'question': 'decide', 'answer': '결정하다, 결정을 내리다'},
-{'question': 'department', 'answer': '부서'},
+<p>decide</p>
+<p>결정하다, 결정을 내리다</p>
+
+<p>department</p>
+<p>부서</p>
+
+
 {'question': 'experienced', 'answer': '경험이 풍부한'},
 {'question': 'inaugural', 'answer': '취임의, 개회의'},
 {'question': 'keynote speaker', 'answer': '기조 연설자'},
