@@ -78,10 +78,16 @@ throughout
 <p>department</p>
 <p>부서</p>
 
+<p>experienced</p>
+<p>경험이 풍부한</p>
 
-{'question': 'experienced', 'answer': '경험이 풍부한'},
-{'question': 'inaugural', 'answer': '취임의, 개회의'},
-{'question': 'keynote speaker', 'answer': '기조 연설자'},
+<p>inaugural</p>
+<p>취임의, 개회의</p>
+
+<p>keynote speaker</p>
+<p>기조 연설자</p>
+
+
 {'question': 'knowledgeable', 'answer': '지식이 있는, 아는 것이 많은'},
 {'question': 'organize', 'answer': '준비하다, 정리하다'},
 {'question': 'organizer', 'answer': '주최자, 조직자'},
