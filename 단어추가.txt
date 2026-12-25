@@ -30,6 +30,8 @@ organize
 준비하다, 정리하다
 organizer
 주최자, 조직자
+pleasure
+기쁨
 research and development
 연구 개발
 serve
@@ -57,6 +59,7 @@ throughout
 {'question': 'knowledgeable', 'answer': '지식이 있는, 아는 것이 많은'},
 {'question': 'organize', 'answer': '준비하다, 정리하다'},
 {'question': 'organizer', 'answer': '주최자, 조직자'},
+{'question': 'pleasure', 'answer': '기쁨'},
 {'question': 'research and development', 'answer': '연구 개발'},
 {'question': 'serve', 'answer': '~로 근무하다, 역할을 하다'},
 {'question': 'serve', 'answer': '~로 근무하다, 역할을 하다'},
