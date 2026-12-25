@@ -1,3 +1,4 @@
+{'question': 'addition', 'answer': '답'}
 addition
 adopt
 채택하다, 입양하다
