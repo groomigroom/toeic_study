@@ -129,5 +129,7 @@ throughout
 <p>throughout</p>
 <p>~전반에, 내내</p>
 
-
+announce
+발표하다
 kindly
+친절하게, 친절한
