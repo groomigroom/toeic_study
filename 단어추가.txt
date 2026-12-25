@@ -99,6 +99,9 @@ throughout
 <p>knowledgeable</p>
 <p>지식이 있는, 아는 것이 많은</p>
 
+<p>muralist</p>
+<p>벽화가</p>
+
 <p>organize</p>
 <p>준비하다, 정리하다</p>
 
