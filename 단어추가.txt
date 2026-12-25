@@ -32,6 +32,8 @@ organizer
 주최자, 조직자
 research and development
 연구 개발
+serve
+~로 근무하다, 역할을 하다
 
 {'question': 'addition', 'answer': '추가된 것, 추가'},
 {'question': 'adopt', 'answer': '채택하다, 입양하다'},
@@ -50,9 +52,10 @@ research and development
 {'question': 'organize', 'answer': '준비하다, 정리하다'},
 {'question': 'organizer', 'answer': '주최자, 조직자'},
 {'question': 'research and development', 'answer': '연구 개발'},
+{'question': 'serve', 'answer': '~로 근무하다, 역할을 하다'},
+{'question': 'serve', 'answer': '~로 근무하다, 역할을 하다'},
+{'question': 'staff', 'answer': ''},
 
-serve
-~로 근무하다, 역할을 하다
 staff
 supervisor
 관리자
