@@ -111,6 +111,9 @@ throughout
 <p>pleasure</p>
 <p>기쁨</p>
 
+<p>refreshment</p>
+<p>가벼운 식사, 원기 회복</p>
+
 <p>research and development</p>
 <p>연구 개발</p>
 
@@ -128,7 +131,3 @@ throughout
 
 
 
-muralist
-벽화가
-refreshment
-가벼운 식사, 원기 회복
