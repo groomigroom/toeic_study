@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>toeic</title>
+</head>
+<body>
+    <div id="one">
+        <p>1번</p>
+        <p style="display: none;">답</p>
+    </div>
+    <div id="two">
+        <p>2번</p>
+        <p style="display: none;">답</p>
+    </div>
+    <div id="three">
+        <p>3번</p>
+        <p style="display: none;">답</p>
+    </div>
+    <script>
+        const divs = [document.querySelector("#one"),
+            document.querySelector("#two"),
+            document.querySelector("#three")
+        ]
+        const questionAndAnswers = [{'question': 'groomi', 'answer': '답'},
+            {'question': 'groomgroom', 'answer': '답2'},
+            {'question': 'groomgroom22', 'answer': '답3'},
+        ]
+
+        divs.forEach((div, index) => {
+            // 현재 순회 중인 div 안의 p 태그들 선택
+            const pTags = div.querySelectorAll("p");
+
+            // 1. 데이터 일괄 삽입 (텍스트 변경)
+            pTags[0].textContent = questionAndAnswers[index].question;
+            pTags[1].textContent = questionAndAnswers[index].answer;
+
+            // 2. 각 div를 클릭할 때마다 해당 문제의 답 보이기/숨기기 일괄 등록
+            div.addEventListener("click", () => {
+                const isHidden = pTags[1].style.display === "none";
+                pTags[1].style.display = isHidden ? "block" : "none";
+            });
+        });
+    </script>
+</body>
+</html>
