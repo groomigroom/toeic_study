@@ -60,10 +60,16 @@ throughout
 <p>apply for</p>
 <p>~에 지원하다</p>
 
+<p>assign</p>
+<p>선임하다, 배치하다</p>
 
-{'question': 'assign', 'answer': '선임하다, 배치하다'},
-{'question': 'assistant', 'answer': '보조원, 조수'},
-{'question': 'concern', 'answer': '관계가 있다, 걱정하다'},
+<p>assistant</p>
+<p>보조원, 조수</p>
+
+<p>concern</p>
+<p>관계가 있다, 걱정하다</p>
+
+
 {'question': 'convention', 'answer': '협의회, 대회'},
 {'question': 'decide', 'answer': '결정하다, 결정을 내리다'},
 {'question': 'department', 'answer': '부서'},
